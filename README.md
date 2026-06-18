@@ -11,6 +11,20 @@ A compact 5-line FIGlet font **Blocky 2.5**, created for the game *Dungeon Reviz
   - Latin Extended (Polish: Ą, Ć, Ę, Ł, Ń, Ó, Ś, Ź, Ż).
 - **Specific kerning**: 1 space between letters, 2 spaces for the space character.
 
+## Examples
+
+### English
+<img src="examples/example_eng.png" alt="English Example" width="720">
+
+### Ukrainian
+<img src="examples/example_ukr.png" alt="Ukrainian Example" width="720">
+
+### Belarusian
+<img src="examples/example_bel.png" alt="Belarusian Example" width="720">
+
+### Polish
+<img src="examples/example_pol.png" alt="Polish Example" width="720">
+
 ## Files
 
 - `blocky_25.flf` — font file in FIGlet format.
