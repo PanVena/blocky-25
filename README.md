@@ -43,3 +43,9 @@ print(pyfiglet.Figlet(font="blocky_25").renderText("Hello"))
 
 This font is distributed under the **MIT** license (see [LICENSE](LICENSE)).
 Author: Pan Vena (Lazy AIs), 2026.
+
+---
+
+## 🎮 Check out Dungeon Revizor: The Game!
+
+This font was originally created to be used in **Dungeon Revizor: The Game**. If you enjoy our open-source tools and assets, please consider supporting our team by adding the game to your Steam Wishlist! Your support helps us create more awesome stuff!
