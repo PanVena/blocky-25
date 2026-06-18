@@ -1,10 +1,8 @@
-"""Копіює blocky_25.flf у теку шрифтів встановленого pyfiglet.
+"""Copies blocky_25.flf into the installed pyfiglet fonts directory.
 
-Використання:
-    python install.py            # встановити
-    python install.py --uninstall # видалити з pyfiglet
-
-Copies blocky_25.flf into the installed pyfiglet fonts directory.
+Usage:
+    python install.py            # install
+    python install.py --uninstall # remove from pyfiglet
 """
 
 from __future__ import annotations
@@ -23,7 +21,7 @@ def _pyfiglet_fonts_dir() -> str:
     try:
         import pyfiglet  # noqa: F401
     except ImportError:
-        sys.exit("pyfiglet не встановлено. Спершу: pip install pyfiglet")
+        sys.exit("pyfiglet is not installed. First run: pip install pyfiglet")
 
     try:
         from importlib.resources import files
@@ -36,21 +34,21 @@ def _pyfiglet_fonts_dir() -> str:
 def install() -> None:
     src = os.path.join(os.path.dirname(os.path.abspath(__file__)), FONT_FILENAME)
     if not os.path.isfile(src):
-        sys.exit(f"Не знайдено шрифт: {src}")
+        sys.exit(f"Font not found: {src}")
     dst_dir = _pyfiglet_fonts_dir()
     dst = os.path.join(dst_dir, FONT_FILENAME)
     shutil.copy2(src, dst)
-    print(f"Встановлено: {dst}")
-    print(f'Перевір: pyfiglet -f {FONT_NAME} "Test"')
+    print(f"Installed: {dst}")
+    print(f'Test: pyfiglet -f {FONT_NAME} "Test"')
 
 
 def uninstall() -> None:
     dst = os.path.join(_pyfiglet_fonts_dir(), FONT_FILENAME)
     if os.path.isfile(dst):
         os.remove(dst)
-        print(f"Видалено: {dst}")
+        print(f"Removed: {dst}")
     else:
-        print(f"Файла нема: {dst}")
+        print(f"File not found: {dst}")
 
 
 def main() -> None:

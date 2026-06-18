@@ -1,8 +1,8 @@
-"""Демо шрифта blocky_25.
+"""Demo for the blocky_25 font.
 
-Викликай:
-    python demo.py             # стандартне слово
-    python demo.py "Привіт!"   # власний текст
+Usage:
+    python demo.py             # standard word
+    python demo.py "Hello!"    # custom text
 """
 
 from __future__ import annotations

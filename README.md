@@ -1,47 +1,45 @@
 # Blocky 2.5 Font
 
-Компактний 5-рядковий FIGlet-шрифт **Blocky 2.5**, створений для гри *Dungeon Revizor: The Game*.
+A compact 5-line FIGlet font **Blocky 2.5**, created for the game *Dungeon Revizor: The Game*.
 
-> A compact 5-line FIGlet font **Blocky 2.5**, created for the game *Dungeon Revizor: The Game*.
+## Features
 
-## Особливості / Features
+- **5 lines height** — ideal for terminal interfaces with limited space.
+- **Full language support**:
+  - Basic Latin.
+  - Cyrillic (Ukrainian: А-Я, Ґ, Є, І, Ї; Belarusian: Ў, Ё, Ы, Э, І).
+  - Latin Extended (Polish: Ą, Ć, Ę, Ł, Ń, Ó, Ś, Ź, Ż).
+- **Specific kerning**: 1 space between letters, 2 spaces for the space character.
 
-- **Висота 5 рядків** — ідеально для термінальних інтерфейсів з обмеженим простором.
-- **Повна підтримка мов**:
-  - Латиниця (Basic Latin).
-  - Українська (Cyrillic: А-Я, Ґ, Є, І, Ї).
-  - Польська (Latin Extended: Ą, Ć, Ę, Ł, Ń, Ó, Ś, Ź, Ż).
-- **Специфічний кернінг**: 1 пробіл між літерами, 2 пробіли для символу пробілу.
+## Files
 
-## Файли / Files
+- `blocky_25.flf` — font file in FIGlet format.
+- `install.py` — script to install into the system `pyfiglet` directory.
+- `demo.py` — quick demonstration of the font.
 
-- `blocky_25.flf` — файл шрифту у форматі FIGlet.
-- `install.py` — скрипт для встановлення у системну директорію `pyfiglet`.
-- `demo.py` — швидка демонстрація роботи шрифту.
-
-## Встановлення / Installation
+## Installation
 
 ```bash
 pip install pyfiglet
 python install.py
 ```
 
-Перевірка:
+Test:
 ```bash
-pyfiglet -f blocky_25 "Привіт"
+pyfiglet -f blocky_25 "Hello"
 ```
 
-## Використання у коді / Use in code
+## Use in code
 
 ```python
 import pyfiglet
 
-# Тимчасове підключення .flf файлу
+# Temporary .flf file connection
 pyfiglet.FigletFont.installFonts("blocky_25.flf")
 print(pyfiglet.Figlet(font="blocky_25").renderText("Hello"))
 ```
 
-## Ліцензія / License
+## License
 
-Цей шрифт поширюється за ліцензією **MIT** (див. [LICENSE](LICENSE)).
-Автор: Pan Vena (Ліниві ШІ / Lazy AIs), 2026.
+This font is distributed under the **MIT** license (see [LICENSE](LICENSE)).
+Author: Pan Vena (Lazy AIs), 2026.
