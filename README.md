@@ -9,6 +9,7 @@ A compact 5-line FIGlet font **Blocky 2.5**, created for the game *Dungeon Reviz
   - Basic Latin.
   - Cyrillic (Ukrainian: А-Я, Ґ, Є, І, Ї; Belarusian: Ў, Ё, Ы, Э, І).
   - Latin Extended (Polish: Ą, Ć, Ę, Ł, Ń, Ó, Ś, Ź, Ż).
+  - Latin Extended (Brazilian Portuguese: Á, À, Â, Ã, Ç, É, Ê, Í, Ó, Ô, Õ, Ú).
 - **Specific kerning**: 1 space between letters, 2 spaces for the space character.
 
 ## Examples
