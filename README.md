@@ -2,6 +2,9 @@
 
 A compact 5-line FIGlet font **Blocky 2.5**, created for the game *Dungeon Revizor: The Game*.
 
+## AI WAS USED FOR AUTOMATIZATION
+I WAS TOO LAZY TO MANUALLY ADD BRAZILIAN TO THE FILE, BECAUSE I DON`T EVEN KNEW HOW IT LOOKED BEFORE IT GENERATED PLACE WHERE TO DRAW FOR ME. 
+
 ## Features
 
 - **5 lines height** — ideal for terminal interfaces with limited space.
